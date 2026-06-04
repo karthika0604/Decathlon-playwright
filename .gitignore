@@ -6,3 +6,6 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Friend's nested project - kept on disk, not tracked
+/Playwright_Practise/
