@@ -1,0 +1,427 @@
+{
+  "cookies": [
+    {
+      "name": "rxVisitor5rjprnb4",
+      "value": "1780556504386V40K4LQJR0IO4OQ45QVNLCDMIQPSSN0A",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dyjsession",
+      "value": "qs0uyyvkosvamuliaue9gk4bb9fb58lw",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1780558319.084846,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "rxvt5rjprnb4",
+      "value": "1780558305563|1780556504388",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_visitorId",
+      "value": "73338b4911489a03452c570263dbf59aa57a5b296e268117b29c1c6e9326d666",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_formatted_address",
+      "value": "Bangalore%20Central%2C%20Bangalore%2C%20560001%2C%20Karnataka",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_pincode",
+      "value": "560001",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_city",
+      "value": "Bengaluru",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_state",
+      "value": "Karnataka",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_latitude",
+      "value": "12.971063",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_longitude",
+      "value": "77.607429",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dtPC5rjprnb4",
+      "value": "-30063$356504379_715h-vQHCGJFSSUTLTVBGJAHEKDFLPUHUWQIOH-0e0",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dtSa5rjprnb4",
+      "value": "true%7CKD13%7C-1%7Cflex-1%20py-2%20pr-2%20pl-2%20text-%5B14px%5D%21%20text-%5B%23101010%5D%20placeholder-rock-400%20transition-all%20duration-30...%7C-%7C1780556507850%7C356504379_715%7Chttps%3A%2F%2Fwww.decathlon.in%2F%7C%7C%7C%7C",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.198056403.1780556509",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1788332509,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLID",
+      "value": "5fce684fe5cc45799792a41d95424901.20260604.20270604",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1812092510.651435,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.496392916.1780556511",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1815116511.117998,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ampDeviceId",
+      "value": "4d5c6c38-2045-47ac-b87b-c7846de6727c",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": 1812092512,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "ampSessionId",
+      "value": "1780556511259",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": 1812092512,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_dyid",
+      "value": "-666531776702635319",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1783148511,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dtCookie5rjprnb4",
+      "value": "v_4_srv_5_sn_370A7EB4BDD4205655B79774C7626119_perc_100000_ol_0_mul_1_app-3A48276f841128e9c7_0_rcs-3Acss_0",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dkt_cartId",
+      "value": "de2e5106-2d24-4a60-a0ac-443c7c02e475",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": 1812092511,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "dkt_sportyRewardsManualToggle",
+      "value": "%7B%22status%22%3Atrue%2C%22timestamp%22%3A1780556511801%2C%22isManual%22%3Afalse%7D",
+      "domain": "www.decathlon.in",
+      "path": "/",
+      "expires": 1812092511,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1780556511895.1440799609382286",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1788332511,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_clck",
+      "value": "6wb9i8%5E2%5Eg6m%5E0%5E2346",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1812092512,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "16F8603781E76E803E64775980986F45",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1814252514.771407,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1781161314.771492,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "16F8603781E76E803E64775980986F45",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1814252514.771523,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "16F8603781E76E803E64775980986F45",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1814252513.932159,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1781161313.932315,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1780557113.932388,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clsk",
+      "value": "tm6z2r%5E1780556514401%5E1%5E0%5Ee.clarity.ms%2Fcollect",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1780642914,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMP_83e66dcc56",
+      "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjI0ZDVjNmMzOC0yMDQ1LTQ3YWMtYjg3Yi1jNzg0NmRlNjcyN2MlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzgwNTU2NTExMjU5JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc4MDU1NjUxODgwNiUyQyUyMmxhc3RFdmVudElkJTIyJTNBMTQlMkMlMjJwYWdlQ291bnRlciUyMiUzQTElN0Q=",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1812092518,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_B81E8ESHR0",
+      "value": "GS2.1.s1780556511$o1$g0$t1780556518$j53$l0$h0",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1815116518.9051,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dy_soct",
+      "value": "1780556519!!qs0uyyvkosvamuliaue9gk4bb9fb58lw~2427237.-8",
+      "domain": ".decathlon.in",
+      "path": "/",
+      "expires": 1812092519,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.decathlon.in",
+      "localStorage": [
+        {
+          "name": "_dyid",
+          "value": "-666531776702635319"
+        },
+        {
+          "name": "searchIndex",
+          "value": "\"dsi_pim_migration\""
+        },
+        {
+          "name": "_dy_att_exps",
+          "value": "1781909|103658385::0:1780556511614:27698:11628:1:0:0.06228339462541044:0.4398926957510412|102628952:103956851|2|11628:1780556511616"
+        },
+        {
+          "name": "searchKeywords_exp_time",
+          "value": "1780556510"
+        },
+        {
+          "name": "_dy_tsrc",
+          "value": "Referral"
+        },
+        {
+          "name": "shoppingToolAction",
+          "value": "\"Search\""
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1780556508699},\"expires\":1788332508699}}"
+        },
+        {
+          "name": "_dyexps",
+          "value": "1781909|103658385::0:1780556511614:27698:11628:1:0:0.06228339462541044:0.4398926957510412|102628952:103956851|1|11628:1780556511616"
+        },
+        {
+          "name": "_dyaud_page",
+          "value": "*2026-06-04*0"
+        },
+        {
+          "name": "AMP_unsent_83e66dcc56",
+          "value": "[{\"device_id\":\"4d5c6c38-2045-47ac-b87b-c7846de6727c\",\"session_id\":1780556511259,\"time\":1780556518806,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"ba8103d9-80a5-47da-a8bd-021d20c63dcb\",\"event_type\":\"Cart Click\",\"groups\":{},\"event_properties\":{\"click location\":\"top navigation\",\"channelType\":\"WEB\"},\"event_id\":14,\"library\":\"amplitude-ts-gtm/3.17.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.7727.15 Safari/537.36\"}]"
+        },
+        {
+          "name": "_dy_soct",
+          "value": "1780556519!!qs0uyyvkosvamuliaue9gk4bb9fb58lw~2427237.-8"
+        },
+        {
+          "name": "algoliaQueryId",
+          "value": "\"8315079fa9a93f97a5a50c845825837c\""
+        },
+        {
+          "name": "recent-search-query",
+          "value": "[{\"id\":\"sport-shoe-for-men\",\"term\":\"sport shoe for men\",\"imageUrl\":\"https://contents.mediadecathlon.com/p2937923/2e003e3b5edef2b2fa841827f25c4a58/men-running-shoes-superior-grip-cushioned-upto-10km-week-jogflow100-black.jpg\"}]"
+        },
+        {
+          "name": "_dycst",
+          "value": "dk.w.c.ms.fst."
+        },
+        {
+          "name": "_dyaud_nchc",
+          "value": "1894287.2086595.1857835.1936054.1984607*16152864@1.16859645@1.17297208@1.17297211@1.17746517@1.18233963@1.19326626@1.21729025@1**1857834@1.1857835@1.1894284@1.1894285@1.1894286@1.1894287@1.1936054@1.1938696@1.1984604@1.1984605@1.1984606@1.1984607@1.2023704@1.2032170@1.2069160@1.2086594@1.2086595@1.2086602@1.2112738@1.2147686@1.2147687@1.2147688@1.2190773@1.2264765@1.2298875@1.2346752@1.2372387@1.2372391@1.2372395@1.2372398@1.2372406@1.2372413@1.2372415@1.2374112@1.2377123@1.2408530@1"
+        },
+        {
+          "name": "_dy_csc",
+          "value": "{\"_pv\":4,\"_ses\":1,\"_prev_ses\":\"qs0uyyvkosvamuliaue9gk4bb9fb58lw\",\"firstpv\":{\"ts\":1780556505441,\"ses\":1,\"pv\":1},\"lastevent_pdp viewed\":{\"ts\":1780556511941,\"ses\":1,\"pv\":3},\"lastpv\":{\"ts\":1780556518800,\"ses\":1,\"pv\":3}}"
+        },
+        {
+          "name": "dtSR5rjprnb4",
+          "value": "v_4_rfnsr_400_vid_QHCGJFSSUTLTVBGJAHEKDFLPUHUWQIOH-0"
+        },
+        {
+          "name": "_dy_device",
+          "value": "{\"brand\":\"Other\",\"type\":\"desktop\",\"os\":\"windows\",\"browser\":\"chrome\"}"
+        },
+        {
+          "name": "searchBarKeywords_data",
+          "value": "{\"searchBarKeywords\":[\"Rain Coats\",\"Running Shoes\",\"Yoga Mats\",\"Hiking Backpacks\",\"Cycles\",\"Football Studs\",\"Gym Tshirts\",\"Badminton Rackets\",\"Caps\",\"Cricket Bats\",\"Fishing Rods\",\"Surfing Shorts\",\"Carrom Boards\",\"Yoga Mats\",\"Table Tennis\",\"Skating\",\"Basketball\",\"Jackets\",\"Rain Coats\",\"Kayaks\",\"Treadmill\"],\"defaultSearchText\":\"Search for 60+ sports and 6,000+ products\"}"
+        }
+      ]
+    }
+  ]
+}

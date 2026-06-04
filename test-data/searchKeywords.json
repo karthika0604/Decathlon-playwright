@@ -1,0 +1,12 @@
+{
+  "TC001": {
+    "keyword": "sport shoe for men",
+    "screenshotResults": "screenshots/sport-shoe-results.png",
+    "screenshotCart": "screenshots/cart-sport-shoe.png"
+  },
+  "TC002": {
+    "keyword": "bags for trekking",
+    "screenshotResults": "screenshots/trekking-bag-results.png",
+    "screenshotCart": "screenshots/cart-trekking-bag.png"
+  }
+}
